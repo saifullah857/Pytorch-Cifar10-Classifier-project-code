@@ -42,8 +42,8 @@ The custom CNN architecture consists of three convolutional blocks followed by t
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
-   cd your-repo-name
+   git clone [https://github.com/saifullah857/Pytorch-Cifar10-Classifier-project-code.git]
+   
    ```
 
 2. **Install the required dependencies:**
@@ -70,5 +70,5 @@ After 10 epochs of training, the model achieves the following performance on the
 ## 👨‍💻 Author
 
 **Saif Ullah** *AI/ML Engineer*
-```
+
 
